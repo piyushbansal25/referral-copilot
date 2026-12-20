@@ -1,0 +1,16 @@
+Platform Engineer
+Company: Adatum Cloud
+Location: Gurugram
+
+We are looking for a Platform Engineer with 4+ years of experience to join our team.
+
+Requirements:
+- K8s
+- terraform
+- AWS
+- CI/CD
+- docker
+
+Nice to have:
+- prometheus
+- grafana

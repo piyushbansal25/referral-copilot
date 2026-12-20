@@ -1,0 +1,16 @@
+Senior Backend Engineer
+Company: Fabrikam Pay
+Location: Mumbai
+
+We are looking for a Senior Backend Engineer with 6+ years of experience to join our team.
+
+Requirements:
+- java
+- Spring Boot
+- PostgreSQL
+- kafka
+- Kubernetes
+
+Nice to have:
+- redis
+- AWS

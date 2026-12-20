@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "referral-copilot"
+version = "0.1.0"
+description = "Agentic referral copilot: rank the people in your own network for a job opening (LangGraph)"
+requires-python = ">=3.10"
+dependencies = ["langgraph>=0.4", "pandas>=2.0", "scikit-learn>=1.3", "joblib>=1.3", "deltalake>=1.0,<2", "pyarrow>=14", "datafusion>=40"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+referral-copilot = "referral_copilot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

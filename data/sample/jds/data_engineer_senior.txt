@@ -1,0 +1,16 @@
+Senior Data Engineer
+Company: Northwind Analytics
+Location: Pune
+
+We are looking for a Senior Data Engineer with 5+ years of experience to join our team.
+
+Requirements:
+- python
+- SQL
+- snowflake
+- airflow
+- dbt
+
+Nice to have:
+- kafka
+- terraform

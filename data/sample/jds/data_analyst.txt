@@ -1,0 +1,14 @@
+Data Analyst
+Company: Litware Retail
+Location: Chennai
+
+We are looking for a Data Analyst with 2+ years of experience to join our team.
+
+Requirements:
+- SQL
+- excel
+- tableau
+- python
+
+Nice to have:
+- Power BI

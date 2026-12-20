@@ -1,0 +1,16 @@
+Frontend Engineer
+Company: Tailspin Labs
+Location: Hyderabad
+
+We are looking for a Frontend Engineer with 3+ years of experience to join our team.
+
+Requirements:
+- ReactJS
+- typescript
+- JS
+- HTML
+- CSS
+
+Nice to have:
+- GraphQL
+- Node.js
